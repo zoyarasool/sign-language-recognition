@@ -1,7 +1,7 @@
 # Real-Time American Sign Language Recognition
 
 A webcam system that reads American Sign Language (ASL) and shows the answer on screen.
-Data Science semester project, National University of Technology, Group 1.
+Data Science semester project, BS Software Engineering, National University of Technology
 
 ## What it recognises
 | Mode | Signs | How |
