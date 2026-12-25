@@ -82,11 +82,6 @@ Our photos and the Kaggle images are not included in this repository.
 * Webcam images are split by capture session; the last session of each letter is the test set.
 * Random seeds are fixed.
 
-## Group 1
-| Name | Registration no. |
-|---|---|
-| Zoya Rasool | F24608056 |
-| Areeba Zeb | F24608022 |
-| Mataiba Rehman | F24608007 |
-| Emaan Shakeel | F24608001 |
-| Farkhunda Latif | F24608060 |
+## Author
+Zoya Rasool
+
