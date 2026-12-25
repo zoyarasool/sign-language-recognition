@@ -1,0 +1,3 @@
+pipeline,frames,ms_per_frame,fps
+mediapipe_landmarks+mlp,150,27.0,37.1
+yolov8n-cls,150,11.5,86.7

@@ -1,0 +1,5 @@
+source,split,detection_rate,detected,images
+kaggle,test_static,1.0,240,240
+kaggle,train,1.0,1435,1435
+webcam,test_webcam,0.9696969696969697,864,891
+webcam,train,0.9620362381363244,1115,1159

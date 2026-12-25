@@ -1,0 +1,24 @@
+train clips: 120   test clips: 120
+test accuracy : 0.958   (95% CI 0.925 - 0.992)
+test macro-F1 : 0.958
+majority baseline accuracy : 0.083
+accuracy for signer sister: 0.958
+
+              precision    recall  f1-score   support
+
+        food       1.00      0.90      0.95        10
+       hello       1.00      1.00      1.00        10
+        help       0.77      1.00      0.87        10
+           j       1.00      0.90      0.95        10
+          no       1.00      1.00      1.00        10
+      please       1.00      1.00      1.00        10
+       sorry       1.00      1.00      1.00        10
+        stop       1.00      0.70      0.82        10
+   thank_you       0.83      1.00      0.91        10
+       water       1.00      1.00      1.00        10
+         yes       1.00      1.00      1.00        10
+           z       1.00      1.00      1.00        10
+
+    accuracy                           0.96       120
+   macro avg       0.97      0.96      0.96       120
+weighted avg       0.97      0.96      0.96       120

@@ -1,0 +1,6 @@
+{
+  "best_model_by_cv": "mlp",
+  "feature_set": "coords+dist+angles",
+  "cv_macro_f1": 0.7905198734184025,
+  "params": "hidden=(128,64), alpha=0.01"
+}
