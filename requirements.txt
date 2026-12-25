@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+opencv-python
+mediapipe==0.10.21
+ultralytics
+torch

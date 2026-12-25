@@ -1,0 +1,24 @@
+# One sign per line. Use _ instead of spaces. Lines starting with # are ignored.
+# J and Z are the two moving letters.
+j
+z
+hello
+thank_you
+please
+sorry
+yes
+no
+help
+water
+food
+bathroom
+where
+money
+name
+stop
+wait
+good
+home
+location
+go
+come
